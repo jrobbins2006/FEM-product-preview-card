@@ -1,0 +1,166 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  --green: hsl(158, 36%, 37%);
+  --cream: hsl(30, 38%, 92%);
+  --dark: hsl(212, 21%, 14%);
+  --gray: hsl(228, 12%, 48%);
+  --white: hsl(0, 0%, 100%);
+  --darkGreen: #1A4032;
+}
+
+
+
+body {
+    background-color: var(--cream);
+    font-family: "Montserrat", sans-serif;
+    height:100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.heading {
+    font-family: "Fraunces", serif;
+}
+
+.container {
+    /* border: 3px solid black; */
+    max-width: 1440px;
+    margin:  auto;
+}
+
+.product-card {
+ box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+border-radius: 8px;
+overflow: hidden;
+}
+
+
+.flex-container {
+    display: flex;
+    height: 456px;
+    
+
+    
+}
+
+.product-img {
+    width:300px;
+    height: 456px;
+    background-image: url('./images/image-product-desktop.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.text-container {
+    display:flex;
+    flex-direction: column;
+    background-color: var(--white);
+    max-width:300px;
+    
+    height: 456px;
+    gap: 24px;
+    padding:   2rem;
+   
+}
+
+.product-title {
+   
+    text-transform: uppercase;
+    color: var(--gray);
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+
+.product-heading {
+    font-size: 32px;
+    line-height: 1;
+    letter-spacing: 0px;
+
+   
+}
+
+.product-text {
+    color: var(--gray);
+    font-size:14px;
+    line-height: 1.6;
+
+}
+
+.product-price-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.sale-price {
+    color: var(--green);
+    font-size: 32px;
+    font-family: "Fraunces", serif;
+    font-weight: 700;
+}
+
+.price {
+    font-size: 13px;
+}
+.btn-container {
+    
+}
+
+
+
+.btn {
+    padding: 1rem 2rem;
+    background-color: var(--green);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+     display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all .3s ease-in-out;
+    width: 100%;
+    justify-content: center;
+}  
+
+.btn:hover {
+   
+    background-color: var(--darkGreen);
+    cursor: pointer;
+}
+
+
+@media  screen and (max-width:640px) {
+    body {
+        
+        flex-direction: column;
+    }
+    .text-container {
+        max-width: 100%;
+        height: auto;
+    }
+    .product-img {
+        width: 100%;
+        height: auto;
+        background-image: url('./images/image-product-mobile.jpg');
+
+
+    }
+    .flex-container {
+   
+    height: auto;
+    flex-direction: column;
+
+    
+}
+
+ 
+
+        
+    
+}
